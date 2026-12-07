@@ -2,6 +2,6 @@
 black==26.10.1
 ruff==0.17.6
 jsonschema==4.26.0
-PyYAML==6.0.3
-pypdf==7.1.1
-coverage==7.17.3
+PyYAML==6.0.4
+pypdf==7.2.0
+coverage==7.18.0
