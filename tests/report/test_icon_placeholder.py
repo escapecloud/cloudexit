@@ -46,7 +46,7 @@ PLACEHOLDER = '<span class="ph" aria-hidden="true">{}</span>'
 
 def with_initials(initials_text, name):
     # The text extractor may give the label before or after the placeholder.
-    return rf"({initials_text}\s+{name}|{name}\s+{initials_text})"
+    return rf"({initials_text}\s*{name}|{name}\s*{initials_text})"
 
 
 def pdf_text(path):
